@@ -81,6 +81,10 @@ Never push to main or merge."
     markets, FSI) in the private Drive doc "CV variants - to review"; the skill picks the
     1-2 topics the ad stresses. Waiting: Andrea reviews the variants (OK / edit / NO).
   - Andrea: remove the old fit-cv skill from the Claude app.
+- [x] **T25. fit-cv: Andrea's feedback** (asked 2026-12-17) - 2026-12-17
+  - Title always "Senior Customer Success Manager"; summary in a plain, human tone with the
+    ad's most repeated words; Dynatrace bullets rewritten for the role (same facts).
+  - Done when: the skill says so and one real CV is made with it (Microsoft, 2026-12-17).
 
 - [x] **T18. Thursday deep scan + the 22 companies without a board** - 2026-10-27
   - Deep scan Thursdays 06:00 UTC (also "Run workflow" > deep): no age limit, companies without

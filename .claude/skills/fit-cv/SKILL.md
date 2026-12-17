@@ -34,12 +34,17 @@ never into the CV (no `[GAP]` markers in the CV: it must be ready to send).
    Use the blocks whose Review says OK or was edited; never a block marked NO. If a block you
    need is not reviewed yet, you may use it and say so in the reply.
 3. **Write the spec** (a JSON file in the scratchpad, format in `build_cv.py`):
-   - `headline`: the main topic's headline, adjusted to the ad's role title where true.
-   - `summary`: the main topic's summary opening, then 2-3 sentences from the master CV
-     aimed at this role, with the ad's keywords only where the CV supports them.
+   - `headline`: always exactly `Senior Customer Success Manager` (Andrea's rule: never
+     change the name, contact line or title).
+   - `summary`: written fresh for this role, in a plain, human tone (no AI buzzwords, AI only
+     where the ad is about AI). Work in the words the ad repeats most (count them), only where
+     the CV supports them. 4-5 sentences: who he is, what he does at Dynatrace in the ad's
+     terms, the HP background, Barcelona and languages.
    - `roles`: one bullet list per role in the CV's order, every role kept with at least one
-     bullet. The topic's lead bullet goes first at its role; then the most relevant bullets.
-     Keep the bullet count and length close to the master so it stays on one page.
+     bullet. Rewrite the Dynatrace bullets for this role: open each with what the ad asks for
+     (e.g. "Grow accounts:", "Build relationships with executives:"), same facts and numbers,
+     most relevant first. Other roles: reorder, keep the wording. Keep the bullet count and
+     length close to the master so it stays on one page.
    - `skills`: one `[label, values]` per skills line of the master (same count); put the
      topic's "Skills first" and the ad's asks first.
 4. **Build the copy.** Export the master as .docx (Drive `download_file_content`, export type
