@@ -298,3 +298,10 @@ verified, what is open or next. Read the last entries to know where things stand
 - Verified on a local copy with the database calls replaced: add, reminder, outcome, overview
   and badge all correct (screenshot in the session); tests OK. Not yet checked on the real
   database (needs Andrea's login). This branch also contains T22 and T23 (PRs #44, #45).
+
+## 2026-12-17 - T25: fit-cv follows Andrea's feedback
+- `.claude/skills/fit-cv/SKILL.md` step 3: the title stays "Senior Customer Success Manager";
+  the summary is written fresh in a plain tone with the ad's most repeated words (only where
+  the CV supports them); the Dynatrace bullets are reworded for the role, same facts.
+- Verified: one real CV built with these rules, checked as PDF (one page, title unchanged,
+  every number from the master CV). Tests OK.
